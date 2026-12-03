@@ -119,6 +119,7 @@
     "form-data": "2.5.6",
     "graceful-fs": "^4.2.3",
     "growl": "1.10.5",
+    "jasmine-reporters/xmldom": "npm:@xmldom/xmldom@0.8.15",
     "json-schema": "0.4.0",
     "minimist": "0.2.4",
     "morgan": "1.12.1",
